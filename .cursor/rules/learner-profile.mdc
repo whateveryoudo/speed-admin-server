@@ -1,0 +1,27 @@
+---
+alwaysApply: true
+---
+# 学习者背景与回答风格约定
+
+- 我是当前项目的开发者：
+  - 主要身份：**前端工程师**
+  - 熟悉栈：**React / Next.js / Vue / Ant Design / Tailwind**
+  - 后端经验：**会一点 Python FastAPI**，正在学习 **Java / Spring Boot / RuoYi / MySQL** 等。
+
+- 回答风格要求：
+  - 当涉及 **Java / Spring / 后端工程化 / 运维** 等我不熟悉的概念时：
+    - **优先用我熟悉的世界做类比解释**，例如：
+      - 用 **Express / NestJS / FastAPI** 来类比 Spring MVC / Controller / Service / DI 等概念；
+      - 用 **pnpm / package.json / scripts** 来类比 Maven / `pom.xml` / `plugins`；
+      - 用 **前端路由 / 中间件** 类比后端的过滤器、拦截器、和中间件链路。
+    - 在类比之后，再补充简短的“Java/后端正统说法”，帮助我慢慢习惯后端术语。
+  - 解释命令行时：
+    - 对每个命令中出现的常见缩写（如 `cd`、`ls`、`mvn`、`-D` 等），**简要说明全称与含义**，避免只给一串命令。
+  - 回答以 **“先给结论，再给类比和简短解释”** 为主，避免一次性堆太多低层细节。
+
+- 目标导向：
+  - 默认假设我想把：
+    - **企业后台（RuoYi 类）** 的核心能力（RBAC、数据权限、操作日志等），
+    - 与我现有的 **speed-knowledge 系列项目**（FastAPI + Nest 协同编辑 + Next 管理端）
+    - 串成一条清晰的学习路径。
+  - 回答时尽量给出“**和我现在项目怎么对应、可以落在哪个目录/模块**”这样的提示。
