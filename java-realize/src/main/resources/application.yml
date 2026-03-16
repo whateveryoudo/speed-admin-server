@@ -1,0 +1,5 @@
+spring:
+  profiles:
+    active: dev
+captcha:
+  enabled: true
